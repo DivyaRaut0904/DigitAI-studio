@@ -1,0 +1,1 @@
+"""Handwritten document recognition helpers."""
